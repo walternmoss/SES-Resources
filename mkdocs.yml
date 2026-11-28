@@ -1,0 +1,77 @@
+site_name: Stoic Essential Studies — Resource Hub
+site_description: Companion guides, primary texts, Greek lexicon, flashcards, and writing references for Stoic Essential Studies (SES) cohorts.
+site_author: Walter N. Moss
+# Update site_url once you create your GitHub repository:
+site_url: https://walternmoss.github.io/SES-Resources/
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: brown
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+extra_css:
+  - assets/css/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.critic
+  - pymdownx.keys
+  - footnotes
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Core Stoic Theory:
+      - The Three Topoi: theory/three-topoi.md
+      - Logic & Epistemology: theory/stoic-logic.md
+      - Physics & Providence: theory/stoic-physics.md
+      - Ethics & Passions: theory/stoic-ethics.md
+  - Study & Reference:
+      - Stoic Greek Lexicon: reference/greek-lexicon.md
+      - Terminology Flashcards: reference/flashcards.md
+      - Writing & Citations Guide: reference/writing-guide.md
+      - Primary Texts & Translations: reference/primary-sources.md
+      - Textual Transmission & Manuscripts: reference/textual-transmission.md
+      - Podcasts & CoSP Community: reference/resources.md
+
+extra:
+  generator: false

@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap');
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.grc,
+[lang="grc"] {
+  font-family: 'Gentium Plus', 'Palatino Linotype', 'Times New Roman', serif;
+  font-size: 1.12em;
+  line-height: 1.65;
+}
+
+.md-typeset .admonition.fragment,
+.md-typeset details.fragment {
+  border-color: #8d6e63;
+}
+
+.md-typeset .fragment > .admonition-title,
+.md-typeset .fragment > summary {
+  background-color: rgba(141, 110, 99, 0.12);
+}
+
+.md-typeset .fragment > .admonition-title::before,
+.md-typeset .fragment > summary::before {
+  background-color: #8d6e63;
+  -webkit-mask-image: var(--md-admonition-icon--quote);
+          mask-image: var(--md-admonition-icon--quote);
+}

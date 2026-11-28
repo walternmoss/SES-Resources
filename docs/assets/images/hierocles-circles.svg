@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="hierocles-title hierocles-desc">
+  <title id="hierocles-title">Hierocles's Concentric Circles of Oikeiosis</title>
+  <desc id="hierocles-desc">A classical Stoic diagram showing five concentric circles of social affinity (oikeiosis) centered on the Self and Mind, expanding outward through Immediate Family, Extended Kin, Neighbors and Fellow Citizens, and the Whole Human Race, with inward-pointing arrows illustrating Hierocles's practice of drawing outer circles toward the center.</desc>
+
+  <defs>
+    <filter id="soft-shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#2c2520" flood-opacity="0.08" />
+    </filter>
+
+    <marker id="arrow-inward" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#bf360c" />
+    </marker>
+  </defs>
+
+  
+  <rect x="0" y="0" width="960" height="540" rx="12" fill="#f4efe8" />
+
+  
+  <text x="480" y="34" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="19" font-weight="700" fill="#2c2520">Hierocles's Concentric Circles: The Practice of Oikeiōsis (οἰκείωσις)</text>
+  <text x="480" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" fill="#6b5e53">Preserved in Stobaeus, Anthology 4.671–673 · Stoic Cosmopolitanism &amp; Appropriate Action (Kathēkon)</text>
+
+  
+  
+  
+  <rect x="24" y="72" width="490" height="392" rx="10" fill="#faf8f5" stroke="#dcd3c6" stroke-width="1.5" filter="url(#soft-shadow)" />
+
+  
+  <circle cx="269" cy="264" r="172" fill="#eceff1" stroke="#607d8b" stroke-width="2" />
+  <text x="269" y="110" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#37474f">5. The Whole Human Race</text>
+
+  
+  <circle cx="269" cy="264" r="138" fill="#e0e7e9" stroke="#546e7a" stroke-width="1.75" />
+  <text x="269" y="144" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#37474f">4. Neighbors &amp; Fellow Citizens</text>
+
+  
+  <circle cx="269" cy="264" r="104" fill="#dcedc8" stroke="#689f38" stroke-width="1.75" />
+  <text x="269" y="178" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#33691e">3. Extended Kin &amp; Friends</text>
+
+  
+  <circle cx="269" cy="264" r="70" fill="#ffccbc" stroke="#d84315" stroke-width="1.75" />
+  <text x="269" y="212" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#bf360c">2. Immediate Family</text>
+
+  
+  <circle cx="269" cy="264" r="36" fill="#bf360c" stroke="#872204" stroke-width="2" />
+  <text x="269" y="261" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">1. Self</text>
+  <text x="269" y="275" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="10.5" font-style="italic" fill="#ffe0b2">(Hēgemonikon)</text>
+
+  
+  <g stroke="#bf360c" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-inward)">
+    <line x1="145" y1="384" x2="226" y2="306" />
+    <line x1="393" y1="384" x2="312" y2="306" />
+    <line x1="94" y1="264" x2="212" y2="264" />
+    <line x1="444" y1="264" x2="326" y2="264" />
+  </g>
+
+  
+  <text x="269" y="452" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="11.5" font-style="italic" fill="#5c5046">Stoic Task: Contract the circles inward toward the center through deliberate attention.</text>
+
+
+  
+  
+  
+  <rect x="530" y="72" width="406" height="392" rx="10" fill="#faf8f5" stroke="#dcd3c6" stroke-width="1.5" filter="url(#soft-shadow)" />
+  <text x="733" y="99" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="15.5" font-weight="700" fill="#3b312b">Drawing the Outer Circles Inward</text>
+  <line x1="550" y1="110" x2="916" y2="110" stroke="#dcd3c6" stroke-width="1.2" />
+
+  
+  <circle cx="564" cy="136" r="12" fill="#bf360c" />
+  <text x="564" y="140" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="13" font-weight="700" fill="#ffffff">1</text>
+  <text x="586" y="133" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2c2520">The Self &amp; Ruling Center (<tspan font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="13">ἡγεμονικόν</tspan>)</text>
+  <text x="586" y="149" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4a4038">One's own mind, body, and immediate self-preservation.</text>
+
+  
+  <circle cx="564" cy="184" r="12" fill="#d84315" />
+  <text x="564" y="188" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="13" font-weight="700" fill="#ffffff">2</text>
+  <text x="586" y="181" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2c2520">Immediate Family</text>
+  <text x="586" y="197" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4a4038">Parents, siblings, spouse, and children.</text>
+
+  
+  <circle cx="564" cy="232" r="12" fill="#689f38" />
+  <text x="564" y="236" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="13" font-weight="700" fill="#ffffff">3</text>
+  <text x="586" y="229" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2c2520">Extended Kin &amp; Close Associates</text>
+  <text x="586" y="245" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4a4038">Uncles, aunts, grandparents, cousins, and close friends.</text>
+
+  
+  <circle cx="564" cy="280" r="12" fill="#546e7a" />
+  <text x="564" y="284" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="13" font-weight="700" fill="#ffffff">4</text>
+  <text x="586" y="277" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2c2520">Neighbors, Demesmen &amp; Fellow Citizens</text>
+  <text x="586" y="293" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4a4038">Local community members and civic compatriots.</text>
+
+  
+  <circle cx="564" cy="328" r="12" fill="#607d8b" />
+  <text x="564" y="332" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="13" font-weight="700" fill="#ffffff">5</text>
+  <text x="586" y="325" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2c2520">The Whole Human Race (<tspan font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="12.5">τὸ τῶν ἀνθρώπων γένος</tspan>)</text>
+  <text x="586" y="341" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4a4038">All humanity (within the wider Cosmopolis of rational beings).</text>
+
+  
+  <rect x="548" y="362" width="370" height="86" rx="7" fill="#f4efe8" stroke="#c8bdb0" stroke-width="1.2" />
+  <text x="562" y="382" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#872204">Hierocles's Practical Exercise:</text>
+  <text x="562" y="400" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4a4038">• Treat people in Circle 3 as if they stood in Circle 2.</text>
+  <text x="562" y="417" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4a4038">• Address elders as "mother/father," peers as "brother/sister."</text>
+  <text x="562" y="434" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4a4038">• Reduce psychological distance without abandoning role duties.</text>
+
+
+  
+  
+  
+  <rect x="24" y="478" width="912" height="44" rx="8" fill="#ffffff" stroke="#dcd3c6" stroke-width="1.2" />
+  <text x="480" y="505" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4a4038">
+    <tspan font-weight="700" fill="#2c2520">Oikeiōsis (Appropriation / Affinity):</tspan> The natural developmental impulse by which self-care matures into active concern for all humanity.
+  </text>
+</svg>
