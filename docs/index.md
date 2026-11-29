@@ -1,6 +1,6 @@
 # Stoic Essential Studies (SES) — Student Resource Hub
 
-Welcome to the companion study site for **Stoic Essential Studies** at the **College of Stoic Philosophers (CoSP)**. These pages provide an evergreen reference for the classical Stoic philosophical system, technical Greek vocabulary, primary sources, and philosophical writing.
+Welcome to the companion study site for **Stoic Essential Studies** at the **College of Stoic Philosophers (CoSP)**. These pages provide a reference for the classical Stoic philosophical system, technical Greek vocabulary, primary sources, and philosophical writing.
 
 ---
 
