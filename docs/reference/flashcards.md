@@ -6,7 +6,7 @@ Drill **40 essential Stoic Greek terms** across the three core domains of Stoic 
 * **Navigate:** Use the `←` and `→` arrow keys or the buttons below the card.
 * **Filter:** Focus on **Psychology & Epistemology**, **Ethics & Value**, or **Physics & Logic**.
 
-*(For full side-by-side reference tables and Hierocles's concentric circles diagram, see the **[Stoic Greek Lexicon](greek-lexicon.md)**.)*
+*(For full side-by-side reference tables, see the **[Stoic Greek Lexicon](greek-lexicon.md)**.)*
 
 <div id="ses-flashcard-app" class="ses-fc-container">
   <div class="ses-fc-toolbar">

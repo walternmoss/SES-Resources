@@ -49,13 +49,6 @@ Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday
 | <span class="grc" lang="grc">ἄνθρωπος</span> | *anthrōpos* | Human being | **Human being / humankind:** Anchors Stoic role ethics and our shared rational, social nature as fellow members of the human community. |
 | <span class="grc" lang="grc">πόλις</span> | *polis* | City / civic community | **City / Cosmic Community (*Cosmopolis*):** Denotes both one's local civic community and the universal city of all rational beings (*Meditations* VI.44). |
 
-![Hierocles's Concentric Circles of Oikeiōsis](../assets/images/hierocles-circles.svg)
-
-!!! note "Textual Precision: All Humanity vs. All Rational Beings"
-    In Hierocles's surviving fragment (Stobaeus, *Anthology* 4.671–673), the fifth and outermost circle is specifically **"the whole human race"** (<span class="grc" lang="grc">τὸ πᾶν τῶν ἀνθρώπων γένος</span>, *to pan tōn anthrōpōn genos*), because his practical exercise targets horizontal kinship and daily social duties among mortals.
-
-    In wider Stoic cosmology and theology, however, the **Cosmopolis** encompasses **all rational beings** (<span class="grc" lang="grc">λογικά</span>, *logika*)—uniting **both gods and human beings** as fellow citizens through their shared participation in cosmic <span class="grc" lang="grc">Λόγος</span> (see Marcus Aurelius, *Meditations* IV.4, VII.9; Epictetus, *Discourses* 1.9). Hierocles's circles map our immediate ethical responsibilities within the human tier of that larger rational community.
-
 ---
 
 ## 3. Physics, Cosmology & Logic (11 Terms)
