@@ -5,9 +5,6 @@ Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday
 !!! tip "Practice with Interactive Flashcards"
     Want to drill these **33 core terms** with flip cards and author filters? Open the **[Terminology Flashcards](flashcards.md)** page.
 
-!!! note "Corpus Insight: Shared Core vs. Authorial Signatures"
-    Comparative computational analysis of Epictetus and Marcus Aurelius (*Digital Scholarship in the Humanities*, 2026) shows that while both authors share a tight core vocabulary (<span class="grc" lang="grc">θεός</span>, <span class="grc" lang="grc">φαντασία</span>, <span class="grc" lang="grc">ἀρετή</span>, <span class="grc" lang="grc">κακός</span>), their lexicons diverge sharply by pedagogical role: **Epictetus** favors terms of volition and classroom training (<span class="grc" lang="grc">προαίρεσις</span> ~28× more frequent, <span class="grc" lang="grc">προσοχή</span>, <span class="grc" lang="grc">συγκατάθεσις</span>), whereas **Marcus Aurelius** favors physical and cosmological terms (<span class="grc" lang="grc">φύσις</span>, <span class="grc" lang="grc">ὅλος</span>, <span class="grc" lang="grc">κόσμος</span>, <span class="grc" lang="grc">πνεῦμα</span>).
-
 ---
 
 ## 1. Psychology, Agency & the Soul
