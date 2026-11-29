@@ -7,6 +7,8 @@ site_url: https://walternmoss.github.io/SES-Resources/
 theme:
   name: material
   language: en
+  favicon: assets/images/favicon.svg
+  logo: assets/images/favicon.svg
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
