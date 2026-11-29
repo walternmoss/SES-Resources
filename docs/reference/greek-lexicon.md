@@ -3,7 +3,7 @@
 Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday words—such as *passion*, *indifferent*, *apathy*, or *nature*—that carry very different connotations in modern English than their Greek originals held in the Stoa. Keeping the technical Greek vocabulary in view prevents misreading Stoic ethics as cold emotional suppression or passive fatalism.
 
 !!! tip "Practice with Interactive Flashcards"
-    Want to drill all **40 core terms** with flip cards and category filters? Open the **[Terminology Flashcards](flashcards.md)** page.
+    Want to drill all **41 core terms** with flip cards and category filters? Open the **[Terminology Flashcards](flashcards.md)** page.
 
 ---
 
@@ -58,7 +58,7 @@ Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday
 
 ---
 
-## 3. Physics, Cosmology & Logic (10 Terms)
+## 3. Physics, Cosmology & Logic (11 Terms)
 
 | Greek Term | Transliteration | Literal Meaning | Stoic Technical Sense & Translation Trap |
 | :--- | :--- | :--- | :--- |
