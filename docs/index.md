@@ -7,7 +7,7 @@ Welcome to the companion study site for **Stoic Essential Studies** at the **Col
 ## Start Here: Language & Practice Tools
 
 * **[Stoic Greek Lexicon](reference/greek-lexicon.md):** Essential technical vocabulary in polytonic Greek (*prohairesis*, *hēgemonikon*, *oikeiōsis*, *apatheia*, *kathēkon*, *pneuma*) with clear definitions that avoid modern English translation traps.
-* **[Terminology Flashcards](reference/flashcards.md):** Interactive 33-card drill deck with keyboard navigation and filters by philosophical domain across Psychology, Ethics, and Physics.
+* **[Terminology Flashcards](reference/flashcards.md):** Interactive 40-card drill deck with keyboard navigation and filters by philosophical domain across Psychology, Ethics, and Physics.
 * **[Writing & Citations Guide](reference/writing-guide.md):** Practical guidance on structuring philosophical reflections, citing classical primary sources accurately, and avoiding common beginner pitfalls.
 
 ---
