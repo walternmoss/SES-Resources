@@ -1,19 +1,19 @@
 # Stoic Terminology Flashcards
 
-Drill **40 essential Stoic Greek terms** across the three core domains of Stoic philosophy.
+Drill **41 essential Stoic Greek terms** across the three core domains of Stoic philosophy.
 
 * **Flip a card:** Click anywhere on the card or press `Space` / `Enter`.
 * **Navigate:** Use the `←` and `→` arrow keys or the buttons below the card.
 * **Filter:** Focus on **Psychology & Epistemology**, **Ethics & Value**, or **Physics & Logic**.
 
-*(For full side-by-side reference tables, see the **[Stoic Greek Lexicon](greek-lexicon.md)**.)*
+*(For full side-by-side reference tables and a primer on Greek prefixes and endings, see the **[Stoic Greek Lexicon](greek-lexicon.md)**—or explore Roman terminology in the **[Stoic Latin Lexicon](latin-lexicon.md)**.)*
 
 <div id="ses-flashcard-app" class="ses-fc-container">
   <div class="ses-fc-toolbar">
     <div class="ses-fc-filters" role="group" aria-label="Filter flashcards by category">
-      <button type="button" class="ses-fc-btn active" data-filter="all">All (40)</button>
+      <button type="button" class="ses-fc-btn active" data-filter="all">All (41)</button>
       <button type="button" class="ses-fc-btn" data-filter="psychology">Psychology &amp; Epistemology (13)</button>
-      <button type="button" class="ses-fc-btn" data-filter="ethics">Ethics &amp; Value (16)</button>
+      <button type="button" class="ses-fc-btn" data-filter="ethics">Ethics &amp; Value (17)</button>
       <button type="button" class="ses-fc-btn" data-filter="physics">Physics &amp; Logic (11)</button>
     </div>
     <div class="ses-fc-actions">
@@ -23,8 +23,8 @@ Drill **40 essential Stoic Greek terms** across the three core domains of Stoic 
   </div>
 
   <div class="ses-fc-status">
-    <span id="ses-fc-counter">Card 1 of 40</span>
-    <span id="ses-fc-mastered-count">Mastered: 0 / 40</span>
+    <span id="ses-fc-counter">Card 1 of 41</span>
+    <span id="ses-fc-mastered-count">Mastered: 0 / 41</span>
   </div>
 
   <div id="ses-fc-card" class="ses-fc-card" tabindex="0" role="button" aria-label="Flashcard. Press Space or click to flip.">
@@ -233,11 +233,11 @@ Drill **40 essential Stoic Greek terms** across the three core domains of Stoic 
     { greek: "ἀπάθεια", translit: "apatheia", cat: "psychology", label: "Psychology & Epistemology", meaning: "Freedom from irrational passions", detail: "Clear-headed emotional equanimity achieved by eliminating false value judgments.", trap: "Never equate with English 'apathy' (listlessness or coldness). Apatheia leaves room for deep affection and duty." },
     { greek: "διάνοια / νοῦς", translit: "dianoia / nous", cat: "psychology", label: "Psychology & Epistemology", meaning: "Discursive intellect / rational mind", detail: "The thinking faculty of the ruling center and its kinship with cosmic reason (Meditations II.1, III.16).", trap: "Distinguishes the inner rational self from the physical body and vital breath." },
 
-    // Ethics & Value (16)
+    // Ethics & Value (17)
     { greek: "ἀρετή", translit: "aretē", cat: "ethics", label: "Ethics & Value", meaning: "Virtue / moral excellence", detail: "The sole intrinsic Good (agathon), unified across practical wisdom (phronēsis), courage (andreia), justice (dikaiosynē), and moderation (sōphrosynē).", trap: "Strip away Victorian moralizing; aretē means fulfilling one's rational, social human function at peak excellence." },
-    { greek: "φρόνησις", translit: "phronēsis", cat: "ethics", label: "Ethics & Value", meaning: "Practical wisdom / prudence", detail: "Knowledge of what is genuinely good, bad, and indifferent in concrete situations—the foundational virtue governing courage, justice, and moderation.", trap: "Not abstract theoretical cleverness alone, but actionable moral discernment in daily choices." },
+    { greek: "φρόνησις", translit: "phronēsis", cat: "ethics", label: "Ethics & Value", meaning: "Practical wisdom / prudence", detail: "Knowledge of what is genuinely good, bad, and indifferent in concrete situations—governing courage, justice, and moderation.", trap: "Closely tied to sophia (wisdom of things divine and human, the abstract noun behind sophos); phronēsis is wisdom applied to ethical action." },
     { greek: "καλός", translit: "kalos", cat: "ethics", label: "Ethics & Value", meaning: "Morally noble / beautiful / honorable", detail: "Designates what is intrinsically admirable, fine, and virtuous in human character and action.", trap: "In Classical Greek, kalos unites moral nobility with beauty—virtue is what makes a human life admirable." },
-    { greek: "κακός (κακία)", translit: "kakos (kakia)", cat: "ethics", label: "Ethics & Value", meaning: "Bad / moral evil / vice", detail: "Moral corruption and vice—the sole genuine harm that a rational human being can suffer.", trap: "Pain, poverty, and death are dispreferred indifferents, not truly kaka (evils)." },
+    { greek: "κακός (κακία / κακά)", translit: "kakos (kakia / kaka)", cat: "ethics", label: "Ethics & Value", meaning: "Bad / moral evil / vice", detail: "Moral corruption and vice (kakia)—the sole genuine harm (kaka, 'bad things') that a rational human being can suffer.", trap: "Pain, poverty, and death are dispreferred indifferents, not truly kaka (evils)." },
     { greek: "ἦθος", translit: "ēthos", cat: "ethics", label: "Ethics & Value", meaning: "Character / habitual moral disposition", detail: "The Greek root of ēthikē (Ethics): a person's settled, reliable moral character formed through repeated choices and habituation.", trap: "Stoic ethics focuses on cultivating sound ēthos rather than merely following external rules." },
     { greek: "τέλος", translit: "telos", cat: "ethics", label: "Ethics & Value", meaning: "Ultimate end / supreme goal of life", detail: "Formulated by Zeno and Cleanthes as 'living in agreement' and 'living in agreement with Nature' (homologoumenōs tē physei zēn).", trap: "Not a future retirement state to reach later, but the organizing purpose fulfilled in every virtuous act now." },
     { greek: "εὐδαιμονία", translit: "eudaimonia", cat: "ethics", label: "Ethics & Value", meaning: "Human flourishing / well-lived life", detail: "The ultimate end (telos) of human life, achieved exclusively and sufficiently through virtue.", trap: "Translating simply as 'happiness' implies a fleeting mood; eudaimonia is objective flourishing across a whole life." },
@@ -246,13 +246,13 @@ Drill **40 essential Stoic Greek terms** across the three core domains of Stoic 
     { greek: "καθῆκον", translit: "kathēkon", cat: "ethics", label: "Ethics & Value", meaning: "Appropriate action / proper function", detail: "Any action admitting of a reasonable defense given our rational nature and social roles (rendered by Cicero as officium).", trap: "Practiced by ordinary learners (prokoptontes) every day—you do not need to be a Sage to perform kathēkonta." },
     { greek: "κατόρθωμα", translit: "katōrthōma", cat: "ethics", label: "Ethics & Value", meaning: "Perfected right action", detail: "An appropriate action (kathēkon) performed specifically from an unshakeable, perfected virtuous disposition (realized only by the Sage).", trap: "Distinguished from ordinary kathēkon not by the external deed, but by the Sage's perfected internal state." },
     { greek: "προκόπτων", translit: "prokoptōn", cat: "ethics", label: "Ethics & Value", meaning: "Moral progressor / student of Stoicism", detail: "Anyone actively training their judgments and habits toward virtue without yet possessing the perfected wisdom of the Sage.", trap: "Stoicism is built for prokoptontes; not yet being a Sage is the normal human starting point, not a failure." },
-    { greek: "σοφός", translit: "sophos", cat: "ethics", label: "Ethics & Value", meaning: "The Stoic Sage", detail: "The regulative ideal of a human being who has perfected reason and virtue, assents only to cataleptic impressions, and experiences zero pathē.", trap: "Even if extraordinarily rare in history, the sophos serves as a clear moral compass for human rational consistency." },
+    { greek: "σοφός (σοφία)", translit: "sophos (sophia)", cat: "ethics", label: "Ethics & Value", meaning: "The Stoic Sage (wisdom)", detail: "The regulative ideal of a human being who has perfected reason and virtue (sophia, knowledge of things divine and human), assents only to cataleptic impressions, and experiences zero pathē.", trap: "Even if extraordinarily rare in history, the sophos serves as a clear moral compass for human rational consistency." },
     { greek: "οἰκείωσις", translit: "oikeiōsis", cat: "ethics", label: "Ethics & Value", meaning: "Appropriation / familiarization / affinity", detail: "The natural developmental impulse moving from self-preservation to active moral concern for family, fellow citizens, and the whole human race.", trap: "Grounds Stoic justice in natural human sociability rather than self-interested social contracts." },
     { greek: "ἄσκησις / μελέτη", translit: "askēsis / meletē", cat: "ethics", label: "Ethics & Value", meaning: "Philosophical training / disciplined practice", detail: "Deliberate philosophical exercise (alongside gymnazō, 'to train') for converting theoretical doctrines into lived habits.", trap: "Stoic askēsis is cognitive and ethical habituation, not extreme bodily self-mortification." },
     { greek: "ἄνθρωπος", translit: "anthrōpos", cat: "ethics", label: "Ethics & Value", meaning: "Human being / humankind", detail: "Anchors Stoic role ethics and our shared rational, social nature as fellow members of the human community.", trap: "Reminds the practitioner of the specific rational and social duties proper to human nature." },
     { greek: "πόλις", translit: "polis", cat: "ethics", label: "Ethics & Value", meaning: "City / Cosmic Community (Cosmopolis)", detail: "Denotes both one's local civic community and the universal city of all rational beings governed by cosmic Logos.", trap: "Dual citizenship: 'As Antoninus, my city is Rome; as a human being, the cosmos' (Meditations VI.44)." },
 
-    // Physics & Logic (11 — Note: πόλις above brings Ethics to 17, making 13 + 17 + 10 = 40!)
+    // Physics & Logic (11)
     { greek: "Λόγος", translit: "Logos", cat: "physics", label: "Physics & Logic", meaning: "Cosmic Reason / ordering principle", detail: "The active, immanent divine intelligence that pervades all matter and manifests in humans as rational speech and thought.", trap: "Not merely 'words'—in Stoic physics, Logos is the rational structure of reality itself." },
     { greek: "φύσις", translit: "physis", cat: "physics", label: "Physics & Logic", meaning: "Nature (both cosmic and human)", detail: "Denotes both the organic constitution of a specific thing and the unified, living cosmos as a whole.", trap: "'Living in agreement with Nature' means aligning human reason with cosmic Logos, not merely 'going outdoors.'" },
     { greek: "ὅλος (τὸ ὅλον)", translit: "holos (to holon)", cat: "physics", label: "Physics & Logic", meaning: "The Whole / unified cosmos", detail: "Situates individual events and hardships as integral parts of a single, rationally ordered cosmic organism.", trap: "Anchors the 'view from above'—nothing good for the Whole can be truly harmful to its part." },
@@ -266,7 +266,6 @@ Drill **40 essential Stoic Greek terms** across the three core domains of Stoic 
     { greek: "λεκτόν (λεκτά)", translit: "lekton (lekta)", cat: "physics", label: "Physics & Logic", meaning: "Sayable / propositional meaning", detail: "One of the four Stoic incorporeals: the abstract, truth-evaluable meaning carried by spoken or written sentences.", trap: "Unlike vocal sound (a body), a lekton is an incorporeal meaning that can be true or false." }
   ];
 
-  // Ensure filter button counts always match CARDS dynamically
   document.querySelector('[data-filter="all"]').textContent = `All (${CARDS.length})`;
   document.querySelector('[data-filter="psychology"]').textContent = `Psychology & Epistemology (${CARDS.filter(c => c.cat === 'psychology').length})`;
   document.querySelector('[data-filter="ethics"]').textContent = `Ethics & Value (${CARDS.filter(c => c.cat === 'ethics').length})`;

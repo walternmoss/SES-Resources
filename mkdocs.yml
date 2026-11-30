@@ -1,7 +1,6 @@
 site_name: Stoic Essential Studies — Resource Hub
-site_description: Companion guides, primary texts, Greek lexicon, flashcards, and writing references for Stoic Essential Studies (SES) cohorts.
+site_description: Companion guides, primary texts, Greek and Latin lexicons, flashcards, and writing references for Stoic Essential Studies (SES) cohorts.
 site_author: Walter N. Moss
-# Update site_url once you create your GitHub repository:
 site_url: https://walternmoss.github.io/SES-Resources/
 
 theme:
@@ -69,7 +68,9 @@ nav:
       - Ethics & Passions: theory/stoic-ethics.md
   - Study & Reference:
       - Stoic Greek Lexicon: reference/greek-lexicon.md
-      - Terminology Flashcards: reference/flashcards.md
+      - Greek Terminology Flashcards: reference/flashcards.md
+      - Stoic Latin Lexicon: reference/latin-lexicon.md
+      - Latin Terminology Flashcards: reference/latin-flashcards.md
       - Writing & Citations Guide: reference/writing-guide.md
       - Primary Texts & Translations: reference/primary-sources.md
       - Textual Transmission & Manuscripts: reference/textual-transmission.md
