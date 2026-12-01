@@ -1,6 +1,6 @@
 # Stoic Latin Terminology Flashcards
 
-Drill **28 essential Stoic Latin terms** from Cicero and Seneca alongside their Greek equivalents.
+Drill **29 essential Stoic Latin terms** from Cicero and Seneca alongside their Greek equivalents.
 
 * **Flip a card:** Click anywhere on the card or press `Space` / `Enter`.
 * **Navigate:** Use the `←` and `→` arrow keys or the buttons below the card.
@@ -11,8 +11,8 @@ Drill **28 essential Stoic Latin terms** from Cicero and Seneca alongside their 
 <div id="ses-latin-fc-app" class="ses-fc-container">
   <div class="ses-fc-toolbar">
     <div class="ses-fc-filters" role="group" aria-label="Filter Latin flashcards by category">
-      <button type="button" class="ses-fc-btn active" data-filter="all">All (28)</button>
-      <button type="button" class="ses-fc-btn" data-filter="psychology">Psychology &amp; Epistemology (9)</button>
+      <button type="button" class="ses-fc-btn active" data-filter="all">All (29)</button>
+      <button type="button" class="ses-fc-btn" data-filter="psychology">Psychology &amp; Epistemology (10)</button>
       <button type="button" class="ses-fc-btn" data-filter="ethics">Ethics &amp; Duty (12)</button>
       <button type="button" class="ses-fc-btn" data-filter="physics">Physics &amp; Providence (7)</button>
     </div>
@@ -23,8 +23,8 @@ Drill **28 essential Stoic Latin terms** from Cicero and Seneca alongside their 
   </div>
 
   <div class="ses-fc-status">
-    <span id="ses-fc-counter">Card 1 of 28</span>
-    <span id="ses-fc-mastered-count">Mastered: 0 / 28</span>
+    <span id="ses-fc-counter">Card 1 of 29</span>
+    <span id="ses-fc-mastered-count">Mastered: 0 / 29</span>
   </div>
 
   <div id="ses-fc-card" class="ses-fc-card" tabindex="0" role="button" aria-label="Flashcard. Press Space or click to flip.">
@@ -219,26 +219,27 @@ Drill **28 essential Stoic Latin terms** from Cicero and Seneca alongside their 
 <script>
 (function() {
   const CARDS = [
-    // Psychology & Epistemology (9)
+    // Psychology & Epistemology (10)
     { latin: "animus / mens", greekEq: "ψυχή / νοῦς (psychē / nous)", cat: "psychology", label: "Psychology & Epistemology", meaning: "The rational soul and governing mind", detail: "In Seneca, animus denotes the rational soul and moral character, while anima refers more broadly to vital breath.", trap: "Translating animus simply as 'spirit' or 'mood' misses its concrete cognitive and moral agency." },
     { latin: "principale", greekEq: "ἡγεμονικόν (hēgemonikon)", cat: "psychology", label: "Psychology & Epistemology", meaning: "The command center / ruling faculty of the soul", detail: "Cicero's and Seneca's rendering of the hēgemonikon—the executive seat of reason, impression-testing, and assent (De Natura Deorum 2.29; Epistles 92.1).", trap: "Emphasizes sovereignty and self-command rather than passive cognition." },
     { latin: "voluntas / propositum", greekEq: "προαίρεσις / βούλησις (prohairesis / boulēsis)", cat: "psychology", label: "Psychology & Epistemology", meaning: "Moral will and settled purpose", detail: "Seneca uses voluntas and propositum to describe our deliberate, self-determining moral orientation (Epistles 95.57).", trap: "Unlike modern notions of arbitrary willpower, Stoic voluntas is rational commitment aligned with truth." },
     { latin: "visum / species", greekEq: "φαντασία (phantasia)", cat: "psychology", label: "Psychology & Epistemology", meaning: "Impression / mental presentation", detail: "Cicero's translation of phantasia (Academica 1.40)—any sensory or intellectual appearance presented to the mind prior to judgment.", trap: "Visum covers internal thoughts and value appearances, not merely visual eyesight." },
     { latin: "comprehensio / perceptio", greekEq: "κατάληψις (katalēpsis)", cat: "psychology", label: "Psychology & Epistemology", meaning: "Cognitive grasp", detail: "Zeno's closed-fist metaphor rendered into Latin by Cicero (Academica 2.145)—the mind's firm, accurate grasp of a cataleptic impression.", trap: "Not casual awareness, but an unerring cognitive grip on reality." },
     { latin: "assensio / approbatio", greekEq: "συγκατάθεσις (synkatathesis)", cat: "psychology", label: "Psychology & Epistemology", meaning: "Assent", detail: "The voluntary act of endorsing an impression as true (Academica 2.37).", trap: "Impressions strike us involuntarily (ictus), but assensio is always within our rational control." },
-    { latin: "impetus", greekEq: "ὁρμή (hormē)", cat: "psychology", label: "Psychology & Epistemology", meaning: "Impulse toward action", detail: "The soul's practical movement toward acting once assent has been given to a judgment (De Finibus 3.23; Seneca, Epistles 113.18).", trap: "In English 'impetuous' means rash; in Stoic Latin impetus is simply the motivational link between judgment and action." },
+    { latin: "impetus / adpetitio", greekEq: "ὁρμή (hormē)", cat: "psychology", label: "Psychology & Epistemology", meaning: "Impulse / instinctive drive toward action", detail: "The soul's practical movement toward acting once assent has been given to a judgment (De Finibus 3.23; Seneca, Epistles 113.18).", trap: "In English 'impetuous' means rash; in Stoic Latin impetus (and Cicero's adpetitio) is the motivational drive linking judgment to action." },
     { latin: "adfectus", greekEq: "πάθος (pathos)", cat: "psychology", label: "Psychology & Epistemology", meaning: "Irrational passion", detail: "Seneca's primary term in De Ira (On Anger) for destructive, excessive emotions caused by false value judgments.", trap: "Do not confuse with modern English 'affection' (warm fondness); in Seneca, adfectus means a diseased, runaway passion." },
+    { latin: "ira", greekEq: "ὀργή / θυμός (orgē / thymos)", cat: "psychology", label: "Psychology & Epistemology", meaning: "Anger (the archetypal passion)", detail: "Analyzed at length in Seneca's De Ira (On Anger)—defined by the Stoics as a voluntary desire to avenge a perceived injury.", trap: "Seneca insists anger cannot be 'moderated' once assented to; it must be prevented at the stage of initial impression." },
     { latin: "tranquillitas", greekEq: "εὐθυμία / ἀπάθεια (euthymia / apatheia)", cat: "psychology", label: "Psychology & Epistemology", meaning: "Tranquility of mind / equanimity", detail: "Steady inner equilibrium free from the turbulence of fear, anger, and restless desire (Seneca, De Tranquillitate Animi).", trap: "Not sluggish passivity; Seneca compares tranquillitas to a clear, steady voyage under full sail." },
 
     // Ethics & Duty (12)
-    { latin: "virtus", greekEq: "ἀρετή (aretē)", cat: "ethics", label: "Ethics & Duty", meaning: "Virtue / moral excellence", detail: "The sole intrinsic Good (summum bonum), unified across prudentia (wisdom), fortitudo (courage), iustitia (justice), and temperantia (moderation).", trap: "Derived from vir ('man/hero'), virtus originally meant martial valor before Cicero and Seneca broadened it into universal moral excellence." },
-    { latin: "honestum", greekEq: "καλόν / ἀγαθόν (kalon / agathon)", cat: "ethics", label: "Ethics & Duty", meaning: "The morally noble / honorable", detail: "Cicero's signature term (De Finibus 3, De Officiis 1) for what is admirable and choiceworthy purely for its own sake.", trap: "Far broader than English 'honesty' (telling the truth); honestum encompasses the entirety of moral nobility." },
+    { latin: "virtus (pl. virtutes)", greekEq: "ἀρετή (aretē)", cat: "ethics", label: "Ethics & Duty", meaning: "Virtue / moral excellence", detail: "The sole intrinsic Good (summum bonum), unified across the four virtutes: prudentia (wisdom), fortitudo (courage), iustitia (justice), and temperantia (moderation).", trap: "Derived from vir ('man/hero'), virtus originally meant martial valor before Cicero and Seneca broadened it into universal moral excellence." },
+    { latin: "honestum (honestus, -a, -um)", greekEq: "καλόν / ἀγαθόν (kalon / agathon)", cat: "ethics", label: "Ethics & Duty", meaning: "The morally noble / honorable", detail: "Cicero's signature term (De Finibus 3, De Officiis 1) for what is admirable and choiceworthy purely for its own sake; gender endings (-us, -a, -um) parallel Greek kalos/kalē/kalon.", trap: "Far broader than English 'honesty' (telling the truth); honestum encompasses the entirety of moral nobility." },
     { latin: "turpe / malum", greekEq: "αἰσχρόν / κακόν (aischron / kakon)", cat: "ethics", label: "Ethics & Duty", meaning: "Moral baseness / vice / evil", detail: "The only genuine evil (malum) capable of harming a human being.", trap: "Poverty, exile, and physical pain are incommoda (disadvantages), never truly mala (moral evils)." },
     { latin: "prudentia / sapientia", greekEq: "φρόνησις / σοφία (phronēsis / sophia)", cat: "ethics", label: "Ethics & Duty", meaning: "Practical wisdom / comprehensive wisdom", detail: "Prudentia is practical moral discernment of what to seek and avoid; sapientia is the perfected wisdom of the Sage concerning things divine and human.", trap: "Prudentia is active ethical judgment, not timid self-protective caution." },
     { latin: "vita beata", greekEq: "εὐδαιμονία (eudaimonia)", cat: "ethics", label: "Ethics & Duty", meaning: "Human flourishing / the blessed life", detail: "The supreme goal (finis bonorum) achieved through virtue alone (Seneca, De Vita Beata; Cicero, Tusculan Disputations 5).", trap: "Beata means flourishing and complete, not merely feeling cheerful." },
     { latin: "indifferentia / media", greekEq: "ἀδιάφορα (adiaphora)", cat: "ethics", label: "Ethics & Duty", meaning: "Indifferents", detail: "Externals lying between virtue and vice that neither make a life happy nor miserable in themselves (De Finibus 3.53).", trap: "Not useless; indifferents are the indispensable field in which virtus operates." },
     { latin: "praeposita / reiecta", greekEq: "προηγμένα / ἀποπροηγμένα (proēgmena / apoproēgmena)", cat: "ethics", label: "Ethics & Duty", meaning: "Preferred / Dispreferred indifferents", detail: "Cicero's paired terms (De Finibus 3.51–52) for externals carrying positive selective value (aestimatio) versus negative value.", trap: "Rational to prefer when consistent with honestum, never to be clung to at the expense of character." },
-    { latin: "officium", greekEq: "καθῆκον (kathēkon)", cat: "ethics", label: "Ethics & Duty", meaning: "Appropriate action / civic and social duty", detail: "Cicero's rendering of kathēkon in De Officiis (On Duties)—actions justified by reason and our social roles.", trap: "Cicero's translation infuses the Greek term with Roman civic obligation and public service." },
+    { latin: "officium (pl. officia)", greekEq: "καθῆκον (kathēkon)", cat: "ethics", label: "Ethics & Duty", meaning: "Appropriate action / obligation / duty", detail: "Cicero's rendering of kathēkon in De Officiis (On Duties)—actions justified by reason and our social roles.", trap: "Cicero's translation infuses the Greek term with Roman civic obligation and public service." },
     { latin: "recte factum", greekEq: "κατόρθωμα (katōrthōma)", cat: "ethics", label: "Ethics & Duty", meaning: "Perfected right action", detail: "An officium performed from a completely perfected, unshakeable virtuous character (De Finibus 3.24).", trap: "Distinguished from ordinary officium by the Sage's perfected internal moral state." },
     { latin: "proficiens", greekEq: "προκόπτων (prokoptōn)", cat: "ethics", label: "Ethics & Duty", meaning: "Moral progressor", detail: "Seneca's term (Epistles 75.8–14) for the committed student of philosophy advancing toward wisdom without yet being a Sage.", trap: "Stoicism is built for proficientes; progressing steadily is the normal human path." },
     { latin: "sapiens", greekEq: "σοφός (sophos)", cat: "ethics", label: "Ethics & Duty", meaning: "The Stoic Sage", detail: "The ideal exemplar of perfected reason, inner freedom, and unshakeable virtue (De Constantia Sapientis).", trap: "Functions as a regulative ideal showing what complete rational consistency looks like." },

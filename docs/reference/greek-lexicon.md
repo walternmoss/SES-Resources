@@ -2,22 +2,10 @@
 
 Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday words—such as *passion*, *indifferent*, *apathy*, or *nature*—that carry very different connotations in modern English than their Greek originals held in the Stoa. Keeping the technical Greek vocabulary in view prevents misreading Stoic ethics as cold emotional suppression or passive fatalism.
 
-!!! tip "Practice with Interactive Flashcards"
-    Want to drill all **41 core Greek terms** with flip cards and category filters? Open the **[Greek Terminology Flashcards](flashcards.md)** page—or compare Roman philosophical terminology in the **[Stoic Latin Lexicon](latin-lexicon.md)**.
-
-??? note "Primer: Reading Stoic Greek Prefixes, Roots & Word Endings"
-    You do not need to read Ancient Greek grammar to spot patterns across Stoic vocabulary. Recognizing a few recurring prefixes and endings turns rote memorization into genuine comprehension:
-
-    * **Common Prefixes:**
-      * **<span class="grc" lang="grc">ἀ- / ἀν-</span> (*a- / an-*, alpha-privative):** Negates a word ("without / not")—e.g., <span class="grc" lang="grc">πάθος</span> (*pathos*, irrational passion) → <span class="grc" lang="grc">ἀπάθεια</span> (*apatheia*, freedom from irrational passions); <span class="grc" lang="grc">διάφορα</span> (*diaphora*, things making a difference) → <span class="grc" lang="grc">ἀδιάφορα</span> (*adiaphora*, indifferents).
-      * **<span class="grc" lang="grc">διά-</span> (*dia-*):** "Through / across / thoroughly"—e.g., <span class="grc" lang="grc">διάνοια</span> (*dianoia*, thinking through / discursive intellect).
-      * **<span class="grc" lang="grc">κατά-</span> (*kata-*):** "Down / thoroughly / completely"—e.g., <span class="grc" lang="grc">κατάληψις</span> (*katalēpsis*, firm cognitive grasp); <span class="grc" lang="grc">κατόρθωμα</span> (*katōrthōma*, action set completely straight).
-      * **<span class="grc" lang="grc">πρό-</span> (*pro-*):** "Before / forward / in advance"—e.g., <span class="grc" lang="grc">προαίρεσις</span> (*prohairesis*, prior moral choice); <span class="grc" lang="grc">προπάθειαι</span> (*propatheiai*, involuntary first movements before assent); <span class="grc" lang="grc">προηγμένα</span> (*proēgmena*, things brought forward / preferred).
-      * **<span class="grc" lang="grc">σύν- / συγ- / συμ-</span> (*syn- / syg- / sym-*):** "Together / with"—e.g., <span class="grc" lang="grc">συγκατάθεσις</span> (*synkatathesis*, putting down together / assent); <span class="grc" lang="grc">συμπάθεια</span> (*sympatheia*, experiencing together / cosmic interconnectedness).
-      * **<span class="grc" lang="grc">εὖ-</span> (*eu-*):** "Well / good"—e.g., <span class="grc" lang="grc">εὐδαιμονία</span> (*eudaimonia*, flourishing); <span class="grc" lang="grc">εὐπάθειαι</span> (*eupatheiai*, rational good feelings).
-    * **Gender, Number & Adjective-to-Noun Patterns:**
-      * Greek adjectives change endings for masculine, feminine, and neuter: <span class="grc" lang="grc">σοφός</span> (*sophos*, masculine "wise man") corresponds to feminine <span class="grc" lang="grc">σοφή</span> (*sophē*, "wise woman"), neuter <span class="grc" lang="grc">σοφόν</span> (*sophon*, "wise thing"), and the abstract noun <span class="grc" lang="grc">σοφία</span> (*sophia*, "wisdom").
-      * Similarly, from the adjective <span class="grc" lang="grc">κακός</span> (*kakos*, "bad"), the neuter plural <span class="grc" lang="grc">κακά</span> (*kaka*) means "bad things / evils," while the feminine abstract noun <span class="grc" lang="grc">κακία</span> (*kakia*) means "vice / moral badness."
+!!! tip "Practice with Interactive Flashcards & Language Guides"
+    * Drill all **42 core Greek terms** with flip cards and category filters on the **[Greek Terminology Flashcards](flashcards.md)** page.
+    * New to Greek word structure? Jump down to **[Prefixes as Clues to Meaning](#5-prefixes-as-clues-to-meaning)** and **[Basics of Gender in Greek](#6-basics-of-gender-in-greek)** at the bottom of this page.
+    * Compare Roman philosophical terminology in the **[Stoic Latin Lexicon](latin-lexicon.md)**.
 
 ---
 
@@ -50,14 +38,14 @@ Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday
 | <span class="grc" lang="grc">καλός</span> | *kalos* | Beautiful / noble / honorable | **Morally noble / admirable:** Designates what is intrinsically fine, honorable, and virtuous in human character and action.<br>*Trap:* Unites aesthetic nobility with moral goodness—virtue is what makes a human life admirable. |
 | <span class="grc" lang="grc">κακός</span> *(noun <span class="grc" lang="grc">κακία</span>; neut. pl. <span class="grc" lang="grc">κακά</span>)* | *kakos* (*kakia*; *kaka*) | Bad / evil / vice | **Bad / moral evil / vice:** Moral corruption and vice (<span class="grc" lang="grc">κακία</span>)—the sole genuine harm (<span class="grc" lang="grc">κακά</span>, "bad things") a human being can suffer.<br>*Trap:* Physical pain, illness, and death are dispreferred indifferents, not truly *kaka* (evils). |
 | <span class="grc" lang="grc">ἦθος</span> | *ēthos* | Custom / character / disposition | **Character / habitual moral disposition:** The Greek root of <span class="grc" lang="grc">ἠθική</span> (Ethics); refers to a person's settled, reliable moral character shaped by repeated choices.<br>*Trap:* Stoic ethics aims at transforming *ēthos* from within rather than merely following external rules. |
-| <span class="grc" lang="grc">τέλος</span> | *telos* | End / completion / goal | **Ultimate end / supreme goal of life:** Formulated by Zeno and Cleanthes as *"living in agreement"* (<span class="grc" lang="grc">ὁμολογουμένως ζῆν</span>) and *"living in agreement with Nature"* (<span class="grc" lang="grc">ὁμολογουμένως τῇ φύσει ζῆν</span>).<br>*Trap:* Not a future retirement state to be reached later, but the organizing purpose fulfilled in every virtuous act right now. |
+| <span class="grc" lang="grc">τέλος</span> | *telos* | End / completion / goal | **Ultimate end / supreme goal of life:** Formulated by Zeno and Cleanthes as *"living in agreement"* (<span class="grc" lang="grc">ὁμολογουμένως ζῆν</span>) and *"living in agreement with Nature"* (<span class="grc" lang="grc">ὁμολογουμένως τῇ φύσει ζῆν</span>).<br>*Trap:* Not a future retirement state to be reached later, but the organizing purpose fulfilled in every virtuous act now. |
 | <span class="grc" lang="grc">εὐδαιμονία</span> | *eudaimonia* | Having a good guardian spirit | **Human flourishing / well-lived life:** The ultimate end (<span class="grc" lang="grc">τέλος</span>) of life, achieved exclusively and sufficiently through virtue.<br>*Trap:* Translating as "happiness" suggests a fleeting mood; *eudaimonia* is an objective condition of flourishing across a whole life. |
 | <span class="grc" lang="grc">ἀδιάφορα</span> | *adiaphora* | Not making a difference | **Indifferents:** Everything outside moral virtue and vice—including health, wealth, reputation, illness, and poverty. They make no difference to moral character or *eudaimonia*.<br>*Trap:* "Indifferent" does **not** mean "worthless" or "to be neglected." Externals are the raw material upon which virtue acts. |
 | <span class="grc" lang="grc">προηγμένα / ἀποπροηγμένα</span> | *proēgmena / apoproēgmena* | Brought forward / pushed away | **Preferred / Dispreferred indifferents:** Externals that naturally align with human constitution (health, adequate resources) vs. those contrary to it (sickness, poverty). Rational agents select preferred indifferents when compatible with virtue, without clinging to them as true goods. |
 | <span class="grc" lang="grc">καθῆκον</span> *(pl. <span class="grc" lang="grc">καθήκοντα</span>)* | *kathēkon* (*kathēkonta*) | What comes down to one | **Appropriate action / proper function:** Any action that admits of a reasonable defense given our nature and social roles (caring for one's health, honoring parents, serving the community). Rendered in Latin by Cicero as *officium*. |
 | <span class="grc" lang="grc">κατόρθωμα</span> | *katōrthōma* | Something set straight | **Right action / perfected moral act:** An appropriate action (*kathēkon*) performed specifically from a virtuous, unshakeable disposition (fully realized only by the Sage). |
 | <span class="grc" lang="grc">προκόπτων</span> *(pl. <span class="grc" lang="grc">προκόπτοντες</span>)* | *prokoptōn* (*prokoptontes*) | One cutting forward | **Moral progressor / student of Stoicism:** Anyone actively training their judgments and habits toward virtue without yet possessing the perfected wisdom of the Sage.<br>*Trap:* Stoicism is designed for *prokoptontes*; not yet being a Sage is the normal human starting point, not a reason for discouragement. |
-| <span class="grc" lang="grc">σοφός</span> *(noun <span class="grc" lang="grc">σοφία</span>)* | *sophos* (*sophia*) | Wise person (wisdom) | **The Stoic Sage:** The regulative ideal of a human being who has perfected reason and virtue (<span class="grc" lang="grc">σοφία</span>, knowledge of things divine and human), gives assent only to cataleptic impressions, and experiences zero irrational *pathē*.<br>*Trap:* Even if extraordinarily rare in history, the *sophos* serves as an essential moral compass—showing what full human rational consistency looks like. |
+| <span class="grc" lang="grc">σοφός</span> *(fem. <span class="grc" lang="grc">σοφή</span>; noun <span class="grc" lang="grc">σοφία</span>)* | *sophos* (*sophē*; *sophia*) | Wise person (wisdom) | **The Stoic Sage:** The regulative ideal of a human being who has perfected reason and virtue (<span class="grc" lang="grc">σοφία</span>, knowledge of things divine and human), gives assent only to cataleptic impressions, and experiences zero irrational *pathē*.<br>*Trap:* Even if extraordinarily rare in history, the *sophos* serves as an essential moral compass—showing what full human rational consistency looks like. |
 | <span class="grc" lang="grc">οἰκείωσις</span> | *oikeiōsis* | Making one's own / familiarization | **Affinity / appropriation:** The natural developmental impulse by which living beings recognize themselves, care for their own constitution, and progressively extend that circle of kinship to family, fellow citizens, and the whole human race (see Hierocles's concentric circles in **[Ethics & Passions](../theory/stoic-ethics.md)**). |
 | <span class="grc" lang="grc">ἄσκησις / μελέτη</span> | *askēsis / meletē* | Training / deliberate practice | **Philosophical training / exercise:** Deliberate cognitive and ethical practice (alongside <span class="grc" lang="grc">γυμνάζω</span>, *gymnazō*, "to train") for digesting philosophical principles into automatic habits.<br>*Trap:* Stoic *askēsis* is mental and moral habituation, not extreme bodily self-mortification. |
 | <span class="grc" lang="grc">ἄνθρωπος</span> | *anthrōpos* | Human being | **Human being / humankind:** Anchors Stoic role ethics and our shared rational, social nature as fellow members of the human community. |
@@ -65,7 +53,7 @@ Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday
 
 ---
 
-## 3. Physics, Cosmology & Logic (11 Terms)
+## 3. Physics, Cosmology & Logic (12 Terms)
 
 | Greek Term | Transliteration | Literal Meaning | Stoic Technical Sense & Translation Trap |
 | :--- | :--- | :--- | :--- |
@@ -74,6 +62,7 @@ Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday
 | <span class="grc" lang="grc">ὅλος (τὸ ὅλον)</span> | *holos (to holon)* | Whole / the entirety | **The Whole:** Situates individual events and personal hardships inside a single, rationally ordered cosmic organism (*Meditations* II.9, IV.40). |
 | <span class="grc" lang="grc">κόσμος</span> | *kosmos* | Order / universe | **Universe / ordered world:** Emphasizes the rational order, beauty, and unity of the universe as a shared home for gods and humans. |
 | <span class="grc" lang="grc">θεός</span> | *theos* | God / deity | **God / Immanent Divine Providence:** Identified pantheistically with Nature (*Physis*), *Logos*, and Zeus as the active ordering principle within matter. |
+| <span class="grc" lang="grc">πρόνοια</span> | *pronoia* | Forethought / foresight | **Divine Providence:** The rational, benevolent governance of the cosmos by immanent God/*Logos*, ordering everything for the best of the Whole (rendered in Latin as *providentia*).<br>*Trap:* Stoic *pronoia* is immanent rational order within nature, not arbitrary supernatural intervention from outside the cosmos. |
 | <span class="grc" lang="grc">πνεῦμα</span> | *pneuma* | Breath / wind | **Active cosmic breath:** A dynamic corporeal mixture of fire and air that permeates all matter, holding objects together through cohesive tension (<span class="grc" lang="grc">τόνος</span>) and operating at its highest pitch in the human rational soul. |
 | <span class="grc" lang="grc">τόνος</span> | *tonos* | Stretching / tension | **Cohesive tension:** The dynamic inward-and-outward physical movement of *pneuma* that gives objects unity, stability, and qualitative properties—and gives the soul strength of character.<br>*Trap:* Moral weakness (<span class="grc" lang="grc">ἀτονία</span>) is literally a slackening of rational tension in the soul. |
 | <span class="grc" lang="grc">συμπάθεια</span> | *sympatheia* | Suffering / experiencing together | **Cosmic sympathy / interconnectedness:** The physical interdependence of all parts of the cosmos as a single living organism (*Meditations* IV.40, VII.9).<br>*Trap:* Originally a physical doctrine of cosmic unity, not merely sentimental pity. |
@@ -89,3 +78,45 @@ Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday
 * <span class="grc" lang="grc">χρῆσις τῶν φαντασιῶν</span> (*chrēsis tōn phantasiōn*) — **"The proper use of impressions"** (Epictetus's core definition of human rational agency).
 * <span class="grc" lang="grc">ἀνέχου καὶ ἀπέχου</span> (*anechou kai apechou*) — **"Endure and abstain"** (Epictetus's famous two-word summary of practical resilience, preserved by Aulus Gellius, *Attic Nights* 17.19.6).
 * <span class="grc" lang="grc">τὸ εἰς ἑαυτὸν ἀναχωρεῖν</span> (*to eis heauton anachōrein*) — **"Retreating into oneself"** (Marcus Aurelius's "inner citadel" practice, *Meditations* IV.3).
+
+---
+
+## 5. Prefixes as Clues to Meaning
+
+Greek prefixes help us understand the basic meanings of technical terms, so it is worthwhile to know their literal and secondary meanings rather than relying solely on rote memorization:
+
+| Prefix | Greek Form | Literal & Secondary Meaning | Stoic Example |
+| :--- | :--- | :--- | :--- |
+| ***a- / an-*** | <span class="grc" lang="grc">ἀ- / ἀν-</span> | **Negation ("privative"):** makes a word negative ("without / not") | <span class="grc" lang="grc">διάφορα</span> (*diaphora*, "difference, distinction") → <span class="grc" lang="grc">ἀδιάφορα</span> (*adiaphora*, "making no distinction / indifferents"); <span class="grc" lang="grc">ἀπάθεια</span> (*apatheia*, "without irrational passion") |
+| ***ana-*** | <span class="grc" lang="grc">ἀνά-</span> | **Up, on, upon, back** | <span class="grc" lang="grc">ἀναχωρεῖν</span> (*anachōrein*, "to retreat / step back into oneself") |
+| ***dia-*** | <span class="grc" lang="grc">διά-</span> | **Through, throughout** | <span class="grc" lang="grc">διάλογος</span> (*dialogos*, a conversation "through speech"); <span class="grc" lang="grc">διάνοια</span> (*dianoia*, "thinking through") |
+| ***epi- (eph'-)*** | <span class="grc" lang="grc">ἐπί- (ἐφ’-)</span> | **Upon, on, at** (before an *h-* sound, elided into *eph'-*) | <span class="grc" lang="grc">ἐφ’ ἡμῖν</span> (*eph’ hēmin*, "on us / up to us") |
+| ***eu-*** | <span class="grc" lang="grc">εὖ-</span> | **Good, well** | <span class="grc" lang="grc">εὐδαιμονία</span> (*eudaimonia*, "flourishing"); <span class="grc" lang="grc">εὐπάθειαι</span> (*eupatheiai*, "rational good feelings") |
+| ***kata- (kath'-)*** | <span class="grc" lang="grc">κατά- (καθ’-)</span> | **Literally "down"; secondarily "thoroughly / completely"** (before an *h-* sound, elided into *kath'-*) | <span class="grc" lang="grc">καταληπτική</span> (*katalēptikē*, "completely graspable"); <span class="grc" lang="grc">καθῆκον</span> (*kathēkon*, "completely appropriate action") |
+| ***pro-*** | <span class="grc" lang="grc">πρό-</span> | **Before, in front of** (in space or time) | <span class="grc" lang="grc">προσοχή</span> (*prosochē*, "holding before one's mind"); <span class="grc" lang="grc">πρόνοια</span> (*pronoia*, "forethought / providence") |
+| ***sun- / syn-*** | <span class="grc" lang="grc">σύν- / συγ- / συμ-</span> | **Together, with** | <span class="grc" lang="grc">συγκατάθεσις</span> (*synkatathesis*, a thorough "putting together" in one's mind, i.e., assent) |
+
+---
+
+## 6. Basics of Gender in Greek
+
+In Classical Greek, as in many European languages, nouns—and the adjectives that describe them—have grammatical gender: **masculine**, **feminine**, or **neuter**. For learners of Stoicism, it is worth recognizing the most common endings for nouns and their partner adjective forms (shown below in the nominative case):
+
+### Common Noun Forms (Nominative Case)
+
+| Gender | Singular | English Meaning | Plural | English Meaning |
+| :--- | :--- | :--- | :--- | :--- |
+| **Masculine** | <span class="grc" lang="grc">ἄνθρωπος</span> (*anthrōpos*) | Man, human | <span class="grc" lang="grc">ἄνθρωποι</span> (*anthrōpoi*) | Men, humans |
+| **Feminine** | <span class="grc" lang="grc">φαντασία</span> (*phantasia*) | Impression | <span class="grc" lang="grc">φαντασίαι</span> (*phantasiai*) | Impressions |
+| **Neuter** | <span class="grc" lang="grc">ἔργον</span> (*ergon*) | Action, work | <span class="grc" lang="grc">ἔργα</span> (*erga*) | Actions, deeds |
+
+### Noun with Partner Adjective (Nominative Case)
+
+| Gender | Singular | English Meaning | Plural | English Meaning |
+| :--- | :--- | :--- | :--- | :--- |
+| **Masculine** | <span class="grc" lang="grc">καλὸς ἄνθρωπος</span> (*kalos anthrōpos*) | A good/noble man | <span class="grc" lang="grc">καλοὶ ἄνθρωποι</span> (*kaloi anthrōpoi*) | Good/noble men |
+| **Feminine** | <span class="grc" lang="grc">καλὴ φαντασία</span> (*kalē phantasia*) | A fine/beautiful impression | <span class="grc" lang="grc">καλαὶ φαντασίαι</span> (*kalai phantasiai*) | Fine/beautiful impressions |
+| **Neuter** | <span class="grc" lang="grc">κακὸν ἔργον</span> (*kakon ergon*) | A bad action | <span class="grc" lang="grc">κακὰ ἔργα</span> (*kaka erga*) | Bad actions |
+
+!!! note "Watch Out for the *-a* Ending"
+    A Greek noun or adjective ending in **-α (*-a*)** can be either **feminine singular** (like <span class="grc" lang="grc">φαντασία</span>, *phantasia*, "impression," or <span class="grc" lang="grc">κακία</span>, *kakia*, "vice") or **neuter plural** (like <span class="grc" lang="grc">ἔργα</span>, *erga*, "deeds," or <span class="grc" lang="grc">κακά</span>, *kaka*, "bad things"), so it is important to consider which is intended from context.

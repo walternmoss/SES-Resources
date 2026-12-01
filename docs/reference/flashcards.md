@@ -1,20 +1,20 @@
 # Stoic Terminology Flashcards
 
-Drill **41 essential Stoic Greek terms** across the three core domains of Stoic philosophy.
+Drill **42 essential Stoic Greek terms** across the three core domains of Stoic philosophy.
 
 * **Flip a card:** Click anywhere on the card or press `Space` / `Enter`.
 * **Navigate:** Use the `←` and `→` arrow keys or the buttons below the card.
 * **Filter:** Focus on **Psychology & Epistemology**, **Ethics & Value**, or **Physics & Logic**.
 
-*(For full side-by-side reference tables and a primer on Greek prefixes and endings, see the **[Stoic Greek Lexicon](greek-lexicon.md)**—or explore Roman terminology in the **[Stoic Latin Lexicon](latin-lexicon.md)**.)*
+*(For full side-by-side reference tables plus guides to Greek prefixes and gender endings, see the **[Stoic Greek Lexicon](greek-lexicon.md)**—or explore Roman terminology in the **[Stoic Latin Lexicon](latin-lexicon.md)**.)*
 
 <div id="ses-flashcard-app" class="ses-fc-container">
   <div class="ses-fc-toolbar">
     <div class="ses-fc-filters" role="group" aria-label="Filter flashcards by category">
-      <button type="button" class="ses-fc-btn active" data-filter="all">All (41)</button>
+      <button type="button" class="ses-fc-btn active" data-filter="all">All (42)</button>
       <button type="button" class="ses-fc-btn" data-filter="psychology">Psychology &amp; Epistemology (13)</button>
       <button type="button" class="ses-fc-btn" data-filter="ethics">Ethics &amp; Value (17)</button>
-      <button type="button" class="ses-fc-btn" data-filter="physics">Physics &amp; Logic (11)</button>
+      <button type="button" class="ses-fc-btn" data-filter="physics">Physics &amp; Logic (12)</button>
     </div>
     <div class="ses-fc-actions">
       <button type="button" id="ses-fc-shuffle" class="ses-fc-btn" title="Shuffle current deck">Shuffle</button>
@@ -23,8 +23,8 @@ Drill **41 essential Stoic Greek terms** across the three core domains of Stoic 
   </div>
 
   <div class="ses-fc-status">
-    <span id="ses-fc-counter">Card 1 of 41</span>
-    <span id="ses-fc-mastered-count">Mastered: 0 / 41</span>
+    <span id="ses-fc-counter">Card 1 of 42</span>
+    <span id="ses-fc-mastered-count">Mastered: 0 / 42</span>
   </div>
 
   <div id="ses-fc-card" class="ses-fc-card" tabindex="0" role="button" aria-label="Flashcard. Press Space or click to flip.">
@@ -220,7 +220,7 @@ Drill **41 essential Stoic Greek terms** across the three core domains of Stoic 
   const CARDS = [
     // Psychology & Epistemology (13)
     { greek: "ἡγεμονικόν", translit: "hēgemonikon", cat: "psychology", label: "Psychology & Epistemology", meaning: "The command center / ruling faculty of the soul", detail: "The rational core where impressions are evaluated, assent is granted or withheld, and impulses originate (Meditations II.2, IV.3).", trap: "Translating merely as 'mind' or 'brain' obscures its executive governing role over the soul's pneuma." },
-    { greek: "προαίρεσις", translit: "prohairesis", cat: "psychology", label: "Psychology & Epistemology", meaning: "Moral character / faculty of choice", detail: "The self-determining rational will—the only domain strictly 'up to us' (eph' hēmin) and immune to external compulsion (Discourses 1.1.23).", trap: "Not isolated momentary whim; it is a stable moral disposition shaped by habitual judgments." },
+    { greek: "προαίρεσις", translit: "prohairesis", cat: "psychology", label: "Psychology & Epistemology", meaning: "Moral character / faculty of choice", detail: "The self-determining rational will—the only domain strictly 'up to us' (eph' hēmin) and immune to external compulsion (Discourses 1.1.23, 1.29).", trap: "Not isolated momentary whim; it is a stable moral disposition shaped by habitual judgments." },
     { greek: "φαντασία", translit: "phantasia", cat: "psychology", label: "Psychology & Epistemology", meaning: "Impression / mental presentation", detail: "Any sensory perception or mental thought presenting a state of affairs to the hēgemonikon before judgment occurs.", trap: "Do not confuse with English 'fantasy' (make-believe); a phantasia is simply how things appear to consciousness." },
     { greek: "φαντασία καταληπτική", translit: "phantasia katalēptikē", cat: "psychology", label: "Psychology & Epistemology", meaning: "Cataleptic (cognitive / graspable) impression", detail: "An impression so clear, distinct, and accurately stamped by an existing object that it cannot arise from what is non-existent—serving as the Stoic criterion of truth.", trap: "A natural perceptual grasp of reality that still requires rational assent to become scientific knowledge (epistēmē)." },
     { greek: "συγκατάθεσις", translit: "synkatathesis", cat: "psychology", label: "Psychology & Epistemology", meaning: "Assent", detail: "The voluntary cognitive act of endorsing an impression as true ('Yes, things are as they appear').", trap: "Impressions are involuntary, but assent is always voluntary and belongs strictly to moral agency." },
@@ -252,12 +252,13 @@ Drill **41 essential Stoic Greek terms** across the three core domains of Stoic 
     { greek: "ἄνθρωπος", translit: "anthrōpos", cat: "ethics", label: "Ethics & Value", meaning: "Human being / humankind", detail: "Anchors Stoic role ethics and our shared rational, social nature as fellow members of the human community.", trap: "Reminds the practitioner of the specific rational and social duties proper to human nature." },
     { greek: "πόλις", translit: "polis", cat: "ethics", label: "Ethics & Value", meaning: "City / Cosmic Community (Cosmopolis)", detail: "Denotes both one's local civic community and the universal city of all rational beings governed by cosmic Logos.", trap: "Dual citizenship: 'As Antoninus, my city is Rome; as a human being, the cosmos' (Meditations VI.44)." },
 
-    // Physics & Logic (11)
+    // Physics & Logic (12)
     { greek: "Λόγος", translit: "Logos", cat: "physics", label: "Physics & Logic", meaning: "Cosmic Reason / ordering principle", detail: "The active, immanent divine intelligence that pervades all matter and manifests in humans as rational speech and thought.", trap: "Not merely 'words'—in Stoic physics, Logos is the rational structure of reality itself." },
     { greek: "φύσις", translit: "physis", cat: "physics", label: "Physics & Logic", meaning: "Nature (both cosmic and human)", detail: "Denotes both the organic constitution of a specific thing and the unified, living cosmos as a whole.", trap: "'Living in agreement with Nature' means aligning human reason with cosmic Logos, not merely 'going outdoors.'" },
     { greek: "ὅλος (τὸ ὅλον)", translit: "holos (to holon)", cat: "physics", label: "Physics & Logic", meaning: "The Whole / unified cosmos", detail: "Situates individual events and hardships as integral parts of a single, rationally ordered cosmic organism.", trap: "Anchors the 'view from above'—nothing good for the Whole can be truly harmful to its part." },
     { greek: "κόσμος", translit: "kosmos", cat: "physics", label: "Physics & Logic", meaning: "Universe / ordered cosmic whole", detail: "Emphasizes the rational order, beauty, and unity of the universe as a shared home for gods and humans.", trap: "Literally implies 'order' and 'adornment'—the Stoic universe is an intelligent, structured living organism." },
     { greek: "θεός", translit: "theos", cat: "physics", label: "Physics & Logic", meaning: "God / Immanent Divine Providence", detail: "Identified pantheistically with Nature (Physis), Cosmic Reason (Logos), and Zeus as the active ordering principle of the universe.", trap: "Stoic theology is pantheistic and immanent—God is the active rational principle within matter, not outside it." },
+    { greek: "πρόνοια", translit: "pronoia", cat: "physics", label: "Physics & Logic", meaning: "Divine Providence / forethought", detail: "The rational, benevolent governance of the cosmos by immanent God/Logos, ordering everything for the best of the Whole (Latin: providentia).", trap: "Stoic pronoia is immanent rational order within nature, not arbitrary supernatural intervention from outside the cosmos." },
     { greek: "πνεῦμα", translit: "pneuma", cat: "physics", label: "Physics & Logic", meaning: "Active cosmic breath / fiery spirit", detail: "A corporeal mixture of fire and air permeating all matter, sustaining objects via cohesive tension (tonos).", trap: "In Stoic materialism, pneuma is a fine physical body, not an immaterial ghost." },
     { greek: "τόνος", translit: "tonos", cat: "physics", label: "Physics & Logic", meaning: "Cohesive tension", detail: "The dynamic inward-and-outward movement of pneuma that gives objects unity and stability—and gives the rational soul strength of character.", trap: "Moral weakness (atonia) is literally a slackening of rational tension in the soul." },
     { greek: "συμπάθεια", translit: "sympatheia", cat: "physics", label: "Physics & Logic", meaning: "Cosmic sympathy / physical interconnectedness", detail: "The physical interdependence of all parts of the universe as a single living organism (Meditations IV.40, VII.9).", trap: "Originally a physical doctrine of cosmic unity, not merely sentimental pity." },
