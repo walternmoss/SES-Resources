@@ -1,6 +1,6 @@
 # Stoic Terminology Flashcards
 
-Drill **42 essential Stoic Greek terms** across the three core domains of Stoic philosophy.
+Drill **45 essential Stoic Greek terms** across the three core domains of Stoic philosophy.
 
 * **Flip a card:** Click anywhere on the card or press `Space` / `Enter`.
 * **Navigate:** Use the `←` and `→` arrow keys or the buttons below the card.
@@ -11,9 +11,9 @@ Drill **42 essential Stoic Greek terms** across the three core domains of Stoic 
 <div id="ses-flashcard-app" class="ses-fc-container">
   <div class="ses-fc-toolbar">
     <div class="ses-fc-filters" role="group" aria-label="Filter flashcards by category">
-      <button type="button" class="ses-fc-btn active" data-filter="all">All (42)</button>
-      <button type="button" class="ses-fc-btn" data-filter="psychology">Psychology &amp; Epistemology (13)</button>
-      <button type="button" class="ses-fc-btn" data-filter="ethics">Ethics &amp; Value (17)</button>
+      <button type="button" class="ses-fc-btn active" data-filter="all">All (45)</button>
+      <button type="button" class="ses-fc-btn" data-filter="psychology">Psychology &amp; Epistemology (15)</button>
+      <button type="button" class="ses-fc-btn" data-filter="ethics">Ethics &amp; Value (18)</button>
       <button type="button" class="ses-fc-btn" data-filter="physics">Physics &amp; Logic (12)</button>
     </div>
     <div class="ses-fc-actions">
@@ -23,8 +23,8 @@ Drill **42 essential Stoic Greek terms** across the three core domains of Stoic 
   </div>
 
   <div class="ses-fc-status">
-    <span id="ses-fc-counter">Card 1 of 42</span>
-    <span id="ses-fc-mastered-count">Mastered: 0 / 42</span>
+    <span id="ses-fc-counter">Card 1 of 45</span>
+    <span id="ses-fc-mastered-count">Mastered: 0 / 45</span>
   </div>
 
   <div id="ses-fc-card" class="ses-fc-card" tabindex="0" role="button" aria-label="Flashcard. Press Space or click to flip.">
@@ -218,7 +218,7 @@ Drill **42 essential Stoic Greek terms** across the three core domains of Stoic 
 <script>
 (function() {
   const CARDS = [
-    // Psychology & Epistemology (13)
+    // Psychology & Epistemology (15)
     { greek: "ἡγεμονικόν", translit: "hēgemonikon", cat: "psychology", label: "Psychology & Epistemology", meaning: "The command center / ruling faculty of the soul", detail: "The rational core where impressions are evaluated, assent is granted or withheld, and impulses originate (Meditations II.2, IV.3).", trap: "Translating merely as 'mind' or 'brain' obscures its executive governing role over the soul's pneuma." },
     { greek: "προαίρεσις", translit: "prohairesis", cat: "psychology", label: "Psychology & Epistemology", meaning: "Moral character / faculty of choice", detail: "The self-determining rational will—the only domain strictly 'up to us' (eph' hēmin) and immune to external compulsion (Discourses 1.1.23, 1.29).", trap: "Not isolated momentary whim; it is a stable moral disposition shaped by habitual judgments." },
     { greek: "φαντασία", translit: "phantasia", cat: "psychology", label: "Psychology & Epistemology", meaning: "Impression / mental presentation", detail: "Any sensory perception or mental thought presenting a state of affairs to the hēgemonikon before judgment occurs.", trap: "Do not confuse with English 'fantasy' (make-believe); a phantasia is simply how things appear to consciousness." },
@@ -232,8 +232,10 @@ Drill **42 essential Stoic Greek terms** across the three core domains of Stoic 
     { greek: "εὐπάθειαι", translit: "eupatheiai", cat: "psychology", label: "Psychology & Epistemology", meaning: "Rational good feelings", detail: "Healthy emotional states grounded in true judgments: joy (chara), caution (eulabeia), and goodwill/wishing (boulēsis).", trap: "Refutes the caricature of the emotionless Stoic—virtue produces rational joy and benevolence." },
     { greek: "ἀπάθεια", translit: "apatheia", cat: "psychology", label: "Psychology & Epistemology", meaning: "Freedom from irrational passions", detail: "Clear-headed emotional equanimity achieved by eliminating false value judgments.", trap: "Never equate with English 'apathy' (listlessness or coldness). Apatheia leaves room for deep affection and duty." },
     { greek: "διάνοια / νοῦς", translit: "dianoia / nous", cat: "psychology", label: "Psychology & Epistemology", meaning: "Discursive intellect / rational mind", detail: "The thinking faculty of the ruling center and its kinship with cosmic reason (Meditations II.1, III.16).", trap: "Distinguishes the inner rational self from the physical body and vital breath." },
+    { greek: "ἐποχή", translit: "epochē", cat: "psychology", label: "Psychology & Epistemology", meaning: "Suspension of judgment", detail: "Deliberately withholding assent (synkatathesis) when an impression is unclear or lacks sufficient evidence.", trap: "A targeted cognitive pause on unverified impressions, not blanket skepticism about reality." },
+    { greek: "ὑπόληψις", translit: "hypolēpsis", cat: "psychology", label: "Psychology & Epistemology", meaning: "Evaluative judgment / supposition", detail: "The belief or interpretation formed when endorsing an impression and assigning value to an event or situation.", trap: "Distress typically comes from our hypolēpsis (value judgment) about an event rather than the bare event itself." },
 
-    // Ethics & Value (17)
+    // Ethics & Value (18)
     { greek: "ἀρετή", translit: "aretē", cat: "ethics", label: "Ethics & Value", meaning: "Virtue / moral excellence", detail: "The sole intrinsic Good (agathon), unified across practical wisdom (phronēsis), courage (andreia), justice (dikaiosynē), and moderation (sōphrosynē).", trap: "Strip away Victorian moralizing; aretē means fulfilling one's rational, social human function at peak excellence." },
     { greek: "φρόνησις", translit: "phronēsis", cat: "ethics", label: "Ethics & Value", meaning: "Practical wisdom / prudence", detail: "Knowledge of what is genuinely good, bad, and indifferent in concrete situations—governing courage, justice, and moderation.", trap: "Closely tied to sophia (wisdom of things divine and human, the abstract noun behind sophos); phronēsis is wisdom applied to ethical action." },
     { greek: "καλός", translit: "kalos", cat: "ethics", label: "Ethics & Value", meaning: "Morally noble / beautiful / honorable", detail: "Designates what is intrinsically admirable, fine, and virtuous in human character and action.", trap: "In Classical Greek, kalos unites moral nobility with beauty—virtue is what makes a human life admirable." },
@@ -251,6 +253,7 @@ Drill **42 essential Stoic Greek terms** across the three core domains of Stoic 
     { greek: "ἄσκησις / μελέτη", translit: "askēsis / meletē", cat: "ethics", label: "Ethics & Value", meaning: "Philosophical training / disciplined practice", detail: "Deliberate philosophical exercise (alongside gymnazō, 'to train') for converting theoretical doctrines into lived habits.", trap: "Stoic askēsis is cognitive and ethical habituation, not extreme bodily self-mortification." },
     { greek: "ἄνθρωπος", translit: "anthrōpos", cat: "ethics", label: "Ethics & Value", meaning: "Human being / humankind", detail: "Anchors Stoic role ethics and our shared rational, social nature as fellow members of the human community.", trap: "Reminds the practitioner of the specific rational and social duties proper to human nature." },
     { greek: "πόλις", translit: "polis", cat: "ethics", label: "Ethics & Value", meaning: "City / Cosmic Community (Cosmopolis)", detail: "Denotes both one's local civic community and the universal city of all rational beings governed by cosmic Logos.", trap: "Dual citizenship: 'As Antoninus, my city is Rome; as a human being, the cosmos' (Meditations VI.44)." },
+    { greek: "αὐτάρκεια", translit: "autarkeia", cat: "ethics", label: "Ethics & Value", meaning: "Self-sufficiency", detail: "The recognition that virtue (aretē) alone is sufficient for human flourishing (eudaimonia) without reliance on external aids.", trap: "Does not mean cutting off friendships or civic duties; it means inner flourishing is not hostage to externals." },
 
     // Physics & Logic (12)
     { greek: "Λόγος", translit: "Logos", cat: "physics", label: "Physics & Logic", meaning: "Cosmic Reason / ordering principle", detail: "The active, immanent divine intelligence that pervades all matter and manifests in humans as rational speech and thought.", trap: "Not merely 'words'—in Stoic physics, Logos is the rational structure of reality itself." },

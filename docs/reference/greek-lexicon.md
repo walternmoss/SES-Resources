@@ -3,13 +3,13 @@
 Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday words—such as *passion*, *indifferent*, *apathy*, or *nature*—that carry very different connotations in modern English than their Greek originals held in the Stoa. Keeping the technical Greek vocabulary in view prevents misreading Stoic ethics as cold emotional suppression or passive fatalism.
 
 !!! tip "Practice with Interactive Flashcards & Language Guides"
-    * Drill all **42 core Greek terms** with flip cards and category filters on the **[Greek Terminology Flashcards](flashcards.md)** page.
+    * Drill all **45 core Greek terms** with flip cards and category filters on the **[Greek Terminology Flashcards](flashcards.md)** page.
     * New to Greek word structure? Jump down to **[Prefixes as Clues to Meaning](#5-prefixes-as-clues-to-meaning)** and **[Basics of Gender in Greek](#6-basics-of-gender-in-greek)** at the bottom of this page.
     * Compare Roman philosophical terminology in the **[Stoic Latin Lexicon](latin-lexicon.md)**.
 
 ---
 
-## 1. Psychology, Epistemology & the Soul (13 Terms)
+## 1. Psychology, Epistemology & the Soul (15 Terms)
 
 | Greek Term | Transliteration | Literal Meaning | Stoic Technical Sense & Translation Trap |
 | :--- | :--- | :--- | :--- |
@@ -26,10 +26,12 @@ Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday
 | <span class="grc" lang="grc">εὐπάθειαι</span> | *eupatheiai* | Good feelings | **Rational good feelings:** Healthy affective states grounded in true value judgments—specifically joy (<span class="grc" lang="grc">χαρά</span>), caution (<span class="grc" lang="grc">εὐλάβεια</span>), and rational wishing/goodwill (<span class="grc" lang="grc">βούλησις</span>).<br>*Trap:* Refutes the caricature of the emotionless Stoic; virtue produces steady joy and benevolence. |
 | <span class="grc" lang="grc">ἀπάθεια</span> | *apatheia* | Without *pathos* | **Freedom from irrational passions:** Clear-headed emotional equanimity achieved by eliminating false value judgments.<br>*Trap:* **Do not equate with English "apathy"** (listlessness or cold indifference). A Stoic possessing *apatheia* is deeply engaged, affectionate, and active—just unclouded by rage, panic, or despair. |
 | <span class="grc" lang="grc">διάνοια / νοῦς</span> | *dianoia / nous* | Discursive thought / mind | **Intellect / rational mind:** The thinking faculty of the *hēgemonikon* and its kinship with cosmic *Logos* (*Meditations* II.1, III.16).<br>*Trap:* Distinguishes the inner thinking self from the body and vital breath. |
+| <span class="grc" lang="grc">ἐποχή</span> | *epochē* | Holding back / suspension | **Suspension of judgment:** Deliberately withholding assent (<span class="grc" lang="grc">συγκατάθεσις</span>) when an impression is unclear or lacks sufficient evidence.<br>*Trap:* In Stoicism, *epochē* is a targeted cognitive pause on unverified impressions, not permanent skepticism about all reality. |
+| <span class="grc" lang="grc">ὑπόληψις</span> | *hypolēpsis* | Taking under / supposition | **Evaluative judgment / supposition:** The belief or interpretation formed when we endorse an impression and assign value to what is happening.<br>*Trap:* Events rarely disturb us on their own; our *hypolēpsis* about what an event means drives our emotional response. |
 
 ---
 
-## 2. Value Theory, Ethics & Training (17 Terms)
+## 2. Value Theory, Ethics & Training (18 Terms)
 
 | Greek Term | Transliteration | Literal Meaning | Stoic Technical Sense & Translation Trap |
 | :--- | :--- | :--- | :--- |
@@ -47,9 +49,10 @@ Many English translations of Epictetus, Marcus Aurelius, and Seneca use everyday
 | <span class="grc" lang="grc">προκόπτων</span> *(pl. <span class="grc" lang="grc">προκόπτοντες</span>)* | *prokoptōn* (*prokoptontes*) | One cutting forward | **Moral progressor / student of Stoicism:** Anyone actively training their judgments and habits toward virtue without yet possessing the perfected wisdom of the Sage.<br>*Trap:* Stoicism is designed for *prokoptontes*; not yet being a Sage is the normal human starting point, not a reason for discouragement. |
 | <span class="grc" lang="grc">σοφός</span> *(fem. <span class="grc" lang="grc">σοφή</span>; noun <span class="grc" lang="grc">σοφία</span>)* | *sophos* (*sophē*; *sophia*) | Wise person (wisdom) | **The Stoic Sage:** The regulative ideal of a human being who has perfected reason and virtue (<span class="grc" lang="grc">σοφία</span>, knowledge of things divine and human), gives assent only to cataleptic impressions, and experiences zero irrational *pathē*.<br>*Trap:* Even if extraordinarily rare in history, the *sophos* serves as an essential moral compass—showing what full human rational consistency looks like. |
 | <span class="grc" lang="grc">οἰκείωσις</span> | *oikeiōsis* | Making one's own / familiarization | **Affinity / appropriation:** The natural developmental impulse by which living beings recognize themselves, care for their own constitution, and progressively extend that circle of kinship to family, fellow citizens, and the whole human race (see Hierocles's concentric circles in **[Ethics & Passions](../theory/stoic-ethics.md)**). |
-| <span class="grc" lang="grc">ἄσκησις / μελέτη</span> | *askēsis / meletē* | Training / deliberate practice | **Philosophical training / exercise:** Deliberate cognitive and ethical practice (alongside <span class="grc" lang="grc">γυμνάζω</span>, *gymnazō*, "to train") for digesting philosophical principles into automatic habits.<br>*Trap:* Stoic *askēsis* is mental and moral habituation, not extreme bodily self-mortification. |
+| <span class="grc" lang="grc">ἄσκησις / μελέτη</span> | *askēsis / meletē* | Training / deliberate practice | **Philosophical training / exercise:** Deliberate cognitive and ethical practice (alongside <span class="grc" lang="grc">γυμνάζω</span>, *gymnazō*, "to train") for converting theoretical doctrines into automatic habits.<br>*Trap:* Stoic *askēsis* is mental and moral habituation, not extreme bodily self-mortification. |
 | <span class="grc" lang="grc">ἄνθρωπος</span> | *anthrōpos* | Human being | **Human being / humankind:** Anchors Stoic role ethics and our shared rational, social nature as fellow members of the human community. |
 | <span class="grc" lang="grc">πόλις</span> | *polis* | City / civic community | **City / Cosmic Community (*Cosmopolis*):** Denotes both one's local civic community and the universal city of all rational beings (*Meditations* VI.44). |
+| <span class="grc" lang="grc">αὐτάρκεια</span> | *autarkeia* | Self-sufficiency | **Self-sufficiency:** The recognition that virtue (<span class="grc" lang="grc">ἀρετή</span>) alone is sufficient for human flourishing (<span class="grc" lang="grc">εὐδαιμονία</span>) without needing external advantages.<br>*Trap:* Stoic *autarkeia* does not mean isolating yourself from family, friends, or community—it means your inner flourishing does not depend on luck or externals. |
 
 ---
 
