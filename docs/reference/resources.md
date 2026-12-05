@@ -38,3 +38,4 @@ Once you complete SES, there are several paths to deepen your study and contribu
 * **[The CoSP *eJournal*](https://collegeofstoicphilosophers.org/ejournal/):** Read peer-contributed Stoic essays or submit your own philosophical writing as an alumnus.
 * **[The CoSP Substack](https://collegeofstoicphilosophers.substack.com/):** Ongoing articles, reflections, and essays from the College.
 * **[The Stoic Elder (Substack)](https://thestoicelder.substack.com/) & [Facebook](https://www.facebook.com/people/Stoic-Elder/100090322590327/):** Daily Stoic wisdom and longer essays shared by CoSP mentor Russell Holt.
+* **Stoic Path — Painted Porch Study Arcade:** Interactive, zero-penalty 5-card practice across History, Logic, Physics, and Ethics with Greek pronunciations and *prokoptōn* milestones — [Launch Stoic Path](https://walternmoss.github.io/Stoic-Path-App/).
