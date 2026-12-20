@@ -13,7 +13,7 @@ This site is compiled via a **static-site pipeline** using **MkDocs** and **Mate
 
 * **Zero Server-Side Dependencies:** When `mkdocs build --strict` runs, all Markdown pages, interactive flashcard widgets, custom typography, and SVG diagrams compile into a self-contained static folder (`site/`) of standard HTML, CSS, JavaScript, and SVG files.
 * **Evergreen, Cohort-Agnostic Design:** Content is organized by philosophical domain and reference utility rather than tied to specific cohort dates or week-by-week syllabus schedules.
-* **Pedagogical Separation of Languages:** Greek (41 terms) and Latin (28 terms) technical vocabularies are housed in separate lexicons and interactive flashcard decks so students can master each tradition's terminology without cognitive overload.
+* **Pedagogical Separation of Languages:** Greek (45 terms) and Latin (28 terms) technical vocabularies are housed in separate lexicons and interactive flashcard decks so students can master each tradition's terminology without cognitive overload.
 
 ---
 

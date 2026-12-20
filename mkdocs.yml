@@ -67,10 +67,7 @@ nav:
       - Physics & Providence: theory/stoic-physics.md
       - Ethics & Passions: theory/stoic-ethics.md
   - Study & Reference:
-      - Stoic Greek Lexicon: reference/greek-lexicon.md
-      - Greek Terminology Flashcards: reference/flashcards.md
-      - Stoic Latin Lexicon: reference/latin-lexicon.md
-      - Latin Terminology Flashcards: reference/latin-flashcards.md
+      - Stoic Lexicon: https://walternmoss.github.io/stoic_lexicon/
       - Writing & Citations Guide: reference/writing-guide.md
       - Primary Texts & Translations: reference/primary-sources.md
       - Textual Transmission & Manuscripts: reference/textual-transmission.md
