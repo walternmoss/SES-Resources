@@ -41,9 +41,6 @@ theme:
 extra_css:
   - assets/css/extra.css
 
-extra_css:
-  - assets/css/extra.css
-
 extra_javascript:
   - assets/js/external-links.js
 
