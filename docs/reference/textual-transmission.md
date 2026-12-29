@@ -59,11 +59,10 @@ When Mount Vesuvius erupted in 79 AD, pyroclastic flows buried and carbonized a 
 * **Medieval Reputation:** A forged 4th-century correspondence between Seneca and the Apostle Paul led early Church writers (such as Jerome) to treat Seneca almost as an honorary Christian, ensuring his texts were copied diligently in monastic scriptoria.
 
 ### Marcus Aurelius (*Meditations*)
-* **Origin:** Written in Greek between c. 170 and 180 AD during military campaigns along the Danube, without a formal title or plan for publication.
-* **Survival by a Thread:** Unlike Seneca, Marcus Aurelius's private notebook nearly vanished. After scattered mentions in late antiquity (including the 4th-century orator Themistius and the 10th-century Byzantine scholar **Arethas of Caesarea**, who noted having his crumbling copy transcribed onto fresh parchment), the text disappears from view for centuries.
-* **The 1559 Editio Princeps:** In 1559, the Swiss scholar **Andreas Gesner** published the first printed edition in Zurich from a Greek manuscript provided from the Palatine Library in Heidelberg (likely originating from Constantinople). Shortly after printing, **that primary manuscript disappeared** and has never been found.
-* **Codex Vaticanus Graecus 1950:** Today, aside from scattered excerpts in medieval florilegia, our knowledge of the complete text of the *Meditations* rests on Gesner's 1559 printed text and a single surviving 14th-century paper manuscript in the Vatican Library (**Codex Vaticanus Graecus 1950**)—making Marcus Aurelius's masterpiece one of the narrowest textual survivals in classical literature.
-
+- **Origin:** Composed in Greek (c. 170–180 CE) on campaign along the Danube as private reflections (*Ta eis heauton*), with no formal title or publication plan.
+- **Survival by a Thread:** Unlike Seneca's letters, Marcus Aurelius's notebook nearly vanished. After sparse late-antique notices—including Themistius and the 10th-century Byzantine scholar **Arethas of Caesarea**, who arranged for a deteriorating copy to be re-transcribed—it largely drops from view for centuries.
+- **The 1558/1559 *Editio Princeps*:** Printed in Zurich by **Andreas Gesner** (at **Conrad Gesner**'s urging), the first printed edition owes its scholarly shape to **Wilhelm Xylander**, who edited the Greek, supplied the Latin translation, and added textual notes from a manuscript tied to the Heidelberg/Palatine tradition. Because that underlying codex vanished after printing, Xylander's edition remains an important witness in its own right.
+- **Codex Vaticanus Graecus 1950:** Aside from scattered excerpts in medieval florilegia, the complete surviving text rests on the 1558/1559 edition and a single 14th-century paper manuscript in the Vatican Library (**Codex Vaticanus Graecus 1950**)—one of the narrowest stemmatic survivals in classical literature.
 ---
 
 ## 4. Why This Matters for SES Students
