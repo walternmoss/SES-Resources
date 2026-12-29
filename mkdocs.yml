@@ -67,11 +67,11 @@ nav:
       - Physics & Providence: theory/stoic-physics.md
       - Ethics & Passions: theory/stoic-ethics.md
   - Study & Reference:
-      - Stoic Lexicon: https://walternmoss.github.io/stoic_lexicon/
       - Writing & Citations Guide: reference/writing-guide.md
+      - Stoic Lexicon: https://walternmoss.github.io/stoic_lexicon/      
       - Primary Texts & Translations: reference/primary-sources.md
       - Textual Transmission & Manuscripts: reference/textual-transmission.md
-      - Podcasts & CoSP Community: reference/resources.md
+      - Recommended Resources & CoSP Community: reference/resources.md
 
 extra:
   generator: false

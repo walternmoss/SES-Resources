@@ -6,8 +6,8 @@ Whether you are just beginning **Stoic Essential Studies (SES)** or preparing to
 
 ## 1. Study Companions & Digital Primary Texts
 
+* **[A New Stoic Handbook](https://walternmoss.github.io/a_new_stoic_handbook/)**: A modern, open-access handbook designed to translate classical Stoic theory into structured daily practice and reflection.
 * **[The Digital Stoic Library](https://walternmoss.github.io/The-Digital-Stoic-Library/):** A Stoic-inspired digital edition of key primary texts—including Epictetus's *Enchiridion* (*Handbook*) and *Discourses*, alongside Marcus Aurelius's *Meditations*—indexed and tagged by core Stoic concepts with integrated commentary.
-  * *Editorial Note:* The initial text and tagging were AI-assisted and are currently undergoing ongoing manual review and refinement of translations, concept tags, and commentary.
 * **[Stoicism on Fire Podcast (Apple Podcasts)](https://podcasts.apple.com/us/podcast/stoicism-on-fire/id1368482721):** Created by CoSP colleague Chris Fisher. Starting from Episode 1 tracks remarkably well alongside the progression of your SES curriculum and reinforces the classical philosophical foundations of Stoicism.
 * **Classic Public-Domain Translations (MIT Internet Classics Archive):** Robust, time-tested English editions for quick online reference:
   * [Epictetus, *The Enchiridion* (trans. Elizabeth Carter)](https://classics.mit.edu/Epictetus/epicench.html)

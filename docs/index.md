@@ -4,10 +4,12 @@ Welcome to the companion study site for **Stoic Essential Studies** at the **Col
 
 ---
 
-## Start Here: Language & Practice Tools
+## Language & Writing Toolkit
 
-- **[Stoic Lexicon & Flashcards](https://walternmoss.github.io/stoic_lexicon/):** Interactive Greek and Latin vocabulary, audio pronunciations, domain filters, and offline flashcard decks.
-- **[Writing & Citations Guide](reference/writing-guide.md):** Practical guidance on structuring philosophical reflections, citing classical primary sources accurately, and avoiding common beginner pitfalls.
+Two helpful references for working with Stoic technical language and putting together your writing assignments:
+
+- [Stoic Lexicon & Flashcards](https://walternmoss.github.io/stoic_lexicon/): Interactive Greek and Latin vocabulary, audio pronunciations, domain filters, and offline flashcard decks.
+- [Writing & Citations Guide](reference/writing-guide.md): Practical guidance on structuring philosophical reflections, citing classical primary sources accurately, and avoiding common beginner pitfalls.
 
 ---
 
